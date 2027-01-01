@@ -10,10 +10,12 @@ Sorry for the lack of ISO imgs floppy disk imgs are really small and Iso Imgs ar
  4. KolibriOS [To kolibriOS](https://github.com/LoveDevOS2014/Opreating-Systems/tree/master/kolibriOS)
  5. Mike OS   [To mikeos](https://github.com/LoveDevOS2014/Opreating-Systems/tree/master/mike%20os)
  6. Macintosh [To apple mac](https://github.com/LoveDevOS2014/Opreating-Systems/tree/master/apple%20macintosh%20systems)
+
 <br>
 and much more in the repo!
 <br>
- # Git
+
+ # Git Commands
  To get the repo via git commands for all systems:
 
     git clone https://github.com/LoveDevOS2014/Opreating-Systems.git
