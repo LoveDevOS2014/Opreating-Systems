@@ -7,12 +7,21 @@ Sorry for the lack of ISO imgs floppy disk imgs are really small and Iso Imgs ar
  1. Nano Linux [To nano Linux](https://github.com/LoveDevOS2014/Opreating-Systems/tree/main/nanolinux)
  2. Freedos [To freedos](https://github.com/LoveDevOS2014/Opreating-Systems/tree/main/freedos)
  3. Temple os [To temple os](https://github.com/LoveDevOS2014/Opreating-Systems/tree/main/temple%20%20os)
+<br>
 and much more in the repo!
  # Git
  To get the repo via git commands for all systems:
 
     git clone https://github.com/LoveDevOS2014/Opreating-Systems.git
     cd Opreating-Systems
-## all assets on this readme
+## all assets on this readme & in genreal
 [to get to assets of readme](https://github.com/LoveDevOS2014/Opreating-Systems/tree/main/assets)
-   
+
+Mose apple stuff from the internet archive from the official apple account good example: https://archive.org/details/AppleMacintoshSystem753
+
+
+## Legal
+
+This is not owned by: Microsoft,Apple,Linux torvolts,Tarry davis, etc
+this is just a library of operating systems for public uses and downloads.
+
